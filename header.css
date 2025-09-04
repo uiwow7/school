@@ -1,0 +1,36 @@
+.header {
+	background-color: var(--bg-color);
+	width: 100%;
+	display: grid;
+	align-items: center;
+	justify-items: center;
+	position: absolute;
+	top: 0;
+	left: 0;
+	padding: 12px;
+}
+
+.header-content {
+	color: var(--text-color);
+	display: flex;
+	gap: 12px;
+}
+
+.header-link {
+	font-size: 1.1em;
+	display: flex;
+	gap: 7px;
+	align-items: center;
+	justify-items: center;
+	cursor: pointer;
+	color: var(--text-color);
+	text-decoration: none;
+}
+
+.header-link:hover {
+	text-decoration: underline;
+}
+
+.header-icon {
+	height: 24px;
+}

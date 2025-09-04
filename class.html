@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>School Todo List</title>
+	<link rel="stylesheet" href="main.css">
+	<link rel="stylesheet" href="header.css">
+</head>
+
+<body>
+	<div class="header">
+		<div class="header-content">
+			<a class="header-link" href="/"><img src="img/home.png" class="header-icon">Home</a>
+			<a class="header-link" href="/subjects"><img src="img/binder.png" class="header-icon">Subjects</a>
+		</div>
+	</div>
+
+	<div class="page-container">
+
+	</div>
+	<script>
+		let subject;
+
+		const urlParams = new URLSearchParams(window.location.search);
+
+		document.addEventListener("DOMContentLoaded", async function () {
+			await fetch('config.json')
+				.then(response => response.json())
+				.then(json => {
+					config = json;
+				}).catch(error => console.error('Error:', error));
+
+			subject = config.subjects[urlParams.get("class")];
+
+
+		});
+	</script>
+</body>
+
+</html>
